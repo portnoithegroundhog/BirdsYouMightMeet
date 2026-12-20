@@ -3,8 +3,6 @@
 # Birds You Might Meet
 ### IN LINCOLN NATIONAL FOREST
 
-*A field guide by Ed Swain*
-
 **Coming January 8, 2027, on Amazon.**
 
 <!-- JANUARY 8: replace the line above with the Amazon link:
