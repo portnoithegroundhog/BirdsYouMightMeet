@@ -1,11 +1,20 @@
-# Birds You Might Meet in Lincoln National Forest
+<div align="center">
 
-## Where to find the book
+# Birds You Might Meet
+### IN LINCOLN NATIONAL FOREST
+
+*A field guide by Ed Swain*
 
 **Coming January 8, 2027, on Amazon.**
 
-Search Amazon for the title, or by ISBN: **9798151980869**.
-A direct link will be added here on release day.
+<!-- JANUARY 8: replace the line above with the Amazon link:
+     **[Find it on Amazon](AMAZON_URL)** -->
+
+Until then, search Amazon for the title, or by ISBN: **9798151980869**
+
+</div>
+
+---
 
 > "I'm not a naturalist. I'm a hiker."
 
@@ -20,7 +29,7 @@ high country in between. Each species gets a full-page illustrated
 collector card image paired with its own article on identification, local
 habitats, and habits, written for walkers rather than specialists.
 
-Inside you'll find:
+## Inside you'll find
 
 - 59 species, illustrated card by card
 - 7 birding hotspots with notes, from James Canyon and Sitting Bull Falls
@@ -29,6 +38,7 @@ Inside you'll find:
 - A master field checklist of all 59 species
 - 61 references for readers who want to dig deeper
 
-Paperback, 5 × 8 in, 148 pages, premium color. $26.99.
+---
 
-Compiled and edited by Ed Swain.
+Paperback, 5 × 8 in, 148 pages, premium color. $26.99.
+ISBN 9798151980869
